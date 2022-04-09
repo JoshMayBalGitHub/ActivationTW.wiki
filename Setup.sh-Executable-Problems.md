@@ -1,1 +1,0 @@
-If you are running Unix-like Operating Systems like Linux, BSD or MacOS, you might have to make Setup.sh executable, because github doesnt save unix permissions, so yeah, a reminder.
