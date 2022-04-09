@@ -16,3 +16,6 @@ So its not saved, at least not by default, after researching there was this one 
 And its the source code, not meant for using as the app, but rather for development, and usually, people will know that you need to make the .sh file executable, and even if, its listed in the readme, if they didnt know it before.
 
 Also, the reason that releases work, is because, .tar.gz, .zip, and others, they usually save unix permissions unlike git. Because it can be specific unlike git which is like a centralized repository, where others would work on it, then make releases of it on a hosting website.
+
+# Dolphin File Manager on Linux
+For some reason, there's this weird behavior that breaks Environment.Exit by... not exiting, it does work by running open in terminal on the folder, none work, the opening by clicking and selecting execute or run in konsole or any terminal... Weird Behavior, that i am not sure i can fix..
