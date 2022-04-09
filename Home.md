@@ -9,4 +9,8 @@ Also, here's a detailed explanation why:
 
 Reminder that github that inherits some git features, and this one of them thats why "git" also applies here.
 
-Its because of some git stuff that makes it so that unix permissions are not saved due to git realizing that it probably wont work on other computers running something that cant or dont know how to decode it. So its not saved, at least not by default, after researching there was this one thread, that said that .git_cache_meta stored file permissions, but i realized that with releases i could make versions for computers with different functionality, but with the source code, it affects everything. And its the source code, not meant for using as the app, but rather for development, and usually, people will know that you need to make the .sh file executable, and even if, its listed in the readme, if they didnt know it before.
+Its because of some git stuff that makes it so that unix permissions are not saved due to git realizing that it probably wont work on other computers running something that cant or dont know how to decode it.
+
+So its not saved, at least not by default, after researching there was this one thread, that said that .git_cache_meta stored file permissions, but i realized that with releases i could make versions for computers with different functionality, but with the source code, it affects everything. 
+
+And its the source code, not meant for using as the app, but rather for development, and usually, people will know that you need to make the .sh file executable, and even if, its listed in the readme, if they didnt know it before.
