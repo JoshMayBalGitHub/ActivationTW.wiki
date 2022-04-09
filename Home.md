@@ -5,7 +5,7 @@ Go to the Sidebar for the information you need, or scroll down.
 # Setup.sh executable problems
 If you are running Unix-like Operating Systems like Linux, BSD or MacOS, you might have to make Setup.sh executable, because github doesnt save unix permissions, so yeah, a reminder.
 
-Also, here's a detailed explanation why:
+## Also, here's a detailed explanation why:
 
 Reminder that github that inherits some git features, and this one of them thats why "git" also applies here.
 
