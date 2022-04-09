@@ -19,3 +19,4 @@ Also, the reason that releases work, is because, .tar.gz, .zip, and others, they
 
 # Dolphin File Manager on Linux
 For some reason, there's this weird behavior that breaks Environment.Exit by... not exiting, it does work by running open in terminal on the folder, none work, the opening by clicking and selecting execute or run in konsole or any terminal... Weird Behavior, that i am not sure i can fix..
+**I did fix it, now at least, just by placing an exit command that worked...**
