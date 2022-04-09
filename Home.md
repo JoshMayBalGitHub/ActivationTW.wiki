@@ -1,4 +1,5 @@
 Welcome to the ActivationTW wiki!
+
 Go to the Sidebar for the information you need, or scroll down.
 
 # Setup.sh executable problems
